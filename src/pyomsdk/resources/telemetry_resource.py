@@ -45,7 +45,7 @@ Retrieve telemetry collection status and configuration details for your Ops Mana
         
         
         enabled: bool = Field(serialization_alias="enabled")
-        r"""Set to `true` to enable telemetry, or `false` to disable telemetry.
+        r"""Set to `true` to enable telemetry, or `false` to disable telemetry. Starting in Ops Manager 9.0.2 and 8.0.28, `false` turns off product usage telemetry: Ops Manager stops collecting and sending it, and `next_job` becomes `null`. Setting `false` requires an active telemetry exemption on the installed license key. To learn how to request an exemption, see [Telemetry Exemption](/docs/ops-manager/current/reference/telemetry-overview/#std-label-om-product-usage-telemetry-exemption)
         """
         
     

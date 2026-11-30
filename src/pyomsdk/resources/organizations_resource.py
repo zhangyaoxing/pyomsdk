@@ -39,7 +39,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -49,7 +49,7 @@ For endpoints that return one result, the response body includes:
         
         
         roles: list[OrgRole] = Field(serialization_alias="roles")
-        r"""Ops Manager [roles](/docs/ops-manager/current/reference/user-roles/#std-label-organization-roles) to assign to the invited user.
+        r"""Ops Manager [roles](/docs/ops-manager/current/reference/user-roles/#std-label-om-organization-roles) to assign to the invited user.
 
 If the user accepts the invitation, Ops Manager assigns these roles to them.
         """
@@ -126,7 +126,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -184,7 +184,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
         
@@ -253,7 +253,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -315,7 +315,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -325,7 +325,7 @@ For endpoints that return one result, the response body includes:
         
         
         roles: list[OrgRole] = Field(serialization_alias="roles")
-        r"""Ops Manager [roles](/docs/ops-manager/current/reference/user-roles/#std-label-organization-roles) to assign to the invited user.
+        r"""Ops Manager [roles](/docs/ops-manager/current/reference/user-roles/#std-label-om-organization-roles) to assign to the invited user.
 
 If the user accepts the invitation, Ops Manager assigns these roles to them.
 
@@ -388,7 +388,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -398,7 +398,7 @@ For endpoints that return one result, the response body includes:
         
         
         roles: list[OrgRole] = Field(serialization_alias="roles")
-        r"""Ops Manager [roles](/docs/ops-manager/current/reference/user-roles/#std-label-organization-roles) to assign to the invited user.
+        r"""Ops Manager [roles](/docs/ops-manager/current/reference/user-roles/#std-label-om-organization-roles) to assign to the invited user.
 
 If the user accepts the invitation, Ops Manager assigns these roles to them.
 
@@ -465,7 +465,7 @@ For endpoints that return a list of results, the `content` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -495,7 +495,7 @@ You cannot specify a global role, project role, or an organization billing admin
         ldap_group_mappings: Optional[list[LdapGroupMappingsParams]] = Field(default=None, serialization_alias="ldapGroupMappings")
         r"""Requires LDAP integration for Ops Manager.
 
-Array of documents that specify the mapping between the Ops Manager [Organization Roles](/docs/ops-manager/current/reference/user-roles/#std-label-organization-roles) and the [LDAP groups.](/docs/ops-manager/current/tutorial/enable-ldap-authentication-for-group/)
+Array of documents that specify the mapping between the Ops Manager [Organization Roles](/docs/ops-manager/current/reference/user-roles/#std-label-om-organization-roles) and the [LDAP groups.](/docs/ops-manager/current/tutorial/enable-ldap-authentication-for-group/)
 
 If specifying `ldapGroupMappings`, mapping for `ORG_OWNER` role is required.
         """
@@ -537,7 +537,7 @@ No description.
         model_config = ConfigDict(populate_by_name=True)
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) to delete.
+        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) to delete.
         """
         
     
@@ -559,7 +559,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -595,7 +595,7 @@ No description.
         model_config = ConfigDict(populate_by_name=True)
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) whose information you want to retrieve.
+        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) whose information you want to retrieve.
         """
         
     
@@ -605,7 +605,7 @@ No description.
         
         
         envelope: Optional[bool] = Field(default=False, serialization_alias="envelope")
-        r"""Specifies whether or not to wrap the response in an [envelope.](/docs/ops-manager/current/core/api/#std-label-api-envelope)
+        r"""Specifies whether or not to wrap the response in an [envelope.](/docs/ops-manager/current/core/api/#std-label-om-api-envelope)
         """
         
         
@@ -627,7 +627,7 @@ For example, if you specify a `name` query parameter of `project1`, Ops Manager 
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Displays response in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Displays response in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -663,7 +663,7 @@ No description.
         model_config = ConfigDict(populate_by_name=True)
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) whose user information you want to retrieve.
+        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) whose user information you want to retrieve.
         """
         
     
@@ -673,7 +673,7 @@ No description.
         
         
         envelope: Optional[bool] = Field(default=None, serialization_alias="envelope")
-        r"""Specifies whether to wrap the response in an [envelope.](/docs/ops-manager/current/core/api/#std-label-api-envelope)
+        r"""Specifies whether to wrap the response in an [envelope.](/docs/ops-manager/current/core/api/#std-label-om-api-envelope)
 
 Defaults to `false`.
         """
@@ -734,7 +734,7 @@ No description.
         
         
         envelope: Optional[bool] = Field(default=False, serialization_alias="envelope")
-        r"""Specifies whether or not to wrap the response in an [envelope.](/docs/ops-manager/current/core/api/#std-label-api-envelope)
+        r"""Specifies whether or not to wrap the response in an [envelope.](/docs/ops-manager/current/core/api/#std-label-om-api-envelope)
         """
         
         
@@ -766,7 +766,7 @@ For example, if you specify a `name` query parameter of `org1`, Ops Manager retu
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Displays response in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Displays response in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -800,7 +800,7 @@ No description.
         model_config = ConfigDict(populate_by_name=True)
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""*(Required.)* The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) whose information you want to retrieve.
+        r"""*(Required.)* The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) whose information you want to retrieve.
         """
         
     
@@ -832,7 +832,7 @@ role](/docs/ops-manager/current/reference/user-roles/#std-label-global-roles) re
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -890,7 +890,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     

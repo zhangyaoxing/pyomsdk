@@ -55,7 +55,7 @@ For endpoints that return a list of results, the `results` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -146,7 +146,7 @@ For endpoints that return a list of results, the `results` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -251,7 +251,7 @@ For endpoints that return a list of results, the `results` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -321,7 +321,7 @@ For endpoints that return a list of results, the `results` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -395,7 +395,7 @@ For endpoints that return a list of results, the `results` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     

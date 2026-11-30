@@ -17,7 +17,7 @@ class TeamsResource(BaseResource):
         model_config = ConfigDict(populate_by_name=True)
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) you want to associate the team with.
+        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) you want to associate the team with.
         """
         
         team_id: str = Field(serialization_alias="TEAM-ID")
@@ -43,7 +43,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -90,7 +90,7 @@ No description.
         model_config = ConfigDict(populate_by_name=True)
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) with which you want to associate the team.
+        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) with which you want to associate the team.
         """
         
     
@@ -112,7 +112,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -159,7 +159,7 @@ No description.
         model_config = ConfigDict(populate_by_name=True)
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) associated with the team.
+        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) associated with the team.
         """
         
         team_id: str = Field(serialization_alias="TEAM-ID")
@@ -185,7 +185,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -225,7 +225,7 @@ No description.
         """
         
         team_id: str = Field(serialization_alias="TEAM-ID")
-        r"""The unique identifier of the [team](/docs/ops-manager/current/tutorial/manage-users/#std-label-manage-teams) whose user membership you want to retrieve.
+        r"""The unique identifier of the [team](/docs/ops-manager/current/tutorial/manage-users/#std-label-om-manage-teams) whose user membership you want to retrieve.
         """
         
     
@@ -254,7 +254,7 @@ For endpoints that return a list of results, the `content` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -290,7 +290,7 @@ No description.
         model_config = ConfigDict(populate_by_name=True)
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) whose teams you want to retrieve.
+        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) whose teams you want to retrieve.
         """
         
     
@@ -319,7 +319,7 @@ For endpoints that return a list of results, the `content` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -355,7 +355,7 @@ No description.
         model_config = ConfigDict(populate_by_name=True)
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) associated with the team.
+        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) associated with the team.
         """
         
         team_id: str = Field(serialization_alias="TEAM-ID")
@@ -381,7 +381,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -417,7 +417,7 @@ No description.
         model_config = ConfigDict(populate_by_name=True)
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) associated with the team.
+        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) associated with the team.
         """
         
         team_name: str = Field(serialization_alias="TEAM-NAME")
@@ -443,7 +443,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -479,7 +479,7 @@ No description.
         model_config = ConfigDict(populate_by_name=True)
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) that contains the team from which you want to remove a MongoDB user.
+        r"""The unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) that contains the team from which you want to remove a MongoDB user.
         """
         
         team_id: str = Field(serialization_alias="TEAM-ID")
@@ -509,7 +509,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -571,7 +571,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -622,7 +622,7 @@ No description.
         """
         
         team_id: str = Field(serialization_alias="TEAM-ID")
-        r"""Unique identifier of the [team](/docs/ops-manager/current/tutorial/manage-users/#std-label-manage-teams) for which you want to update roles.
+        r"""Unique identifier of the [team](/docs/ops-manager/current/tutorial/manage-users/#std-label-om-manage-teams) for which you want to update roles.
         """
         
     
@@ -632,7 +632,7 @@ No description.
         
         
         envelope: Optional[bool] = Field(default=None, serialization_alias="envelope")
-        r"""Flag that specifies whether or not to wrap the response in an [envelope.](/docs/ops-manager/current/core/api/#std-label-api-envelope)
+        r"""Flag that specifies whether or not to wrap the response in an [envelope.](/docs/ops-manager/current/core/api/#std-label-om-api-envelope)
 
 Defaults to `false`.
         """

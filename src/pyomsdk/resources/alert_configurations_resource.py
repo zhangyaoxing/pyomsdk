@@ -39,7 +39,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -382,6 +382,22 @@ After you create a third-party integration that requires an API or integration k
 - Query the third-party integration settings through the API.
             """
             
+            oauth2_config: Optional[dict] = Field(default=None, serialization_alias="oauth2Config")
+            r"""OAuth 2.0 client credentials that Ops Manager uses to obtain a bearer access token for webhook notifications. Specify this field only if `"notifications.typeName" : "WEBHOOK"`. If you specify this field, set `tokenUrl`, `clientId`, and `clientSecret` together.
+            """
+            
+            client_id: Optional[str] = Field(default=None, serialization_alias="clientId")
+            r"""Client identifier that Ops Manager uses when authenticating to the OAuth 2.0 token endpoint.
+            """
+            
+            client_secret: Optional[str] = Field(default=None, serialization_alias="clientSecret")
+            r"""Client secret that Ops Manager uses with the client ID when authenticating to the OAuth 2.0 token endpoint.
+            """
+            
+            token_url: Optional[str] = Field(default=None, serialization_alias="tokenUrl")
+            r"""Token endpoint that Ops Manager calls to obtain a bearer access token.
+            """
+            
             role: Optional[str] = Field(default=None, serialization_alias="role")
             r"""Ops Manager role in current Project. Required if `"notifications.typeName" : "GROUP"`.
             """
@@ -544,7 +560,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -606,7 +622,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -682,7 +698,7 @@ For endpoints that return a list of results, the `content` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -751,7 +767,7 @@ For endpoints that return a list of results, the `content` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -801,7 +817,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -868,7 +884,7 @@ For endpoints that return a list of results, the `content` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -973,7 +989,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -1314,6 +1330,22 @@ After you create a third-party integration that requires an API or integration k
 
 - View or edit the alert through the UI.
 - Query the third-party integration settings through the API.
+            """
+            
+            oauth2_config: Optional[dict] = Field(default=None, serialization_alias="oauth2Config")
+            r"""OAuth 2.0 client credentials that Ops Manager uses to obtain a bearer access token for webhook notifications. Specify this field only if `"notifications.typeName" : "WEBHOOK"`. If you specify this field, set `tokenUrl`, `clientId`, and `clientSecret` together.
+            """
+            
+            client_id: Optional[str] = Field(default=None, serialization_alias="clientId")
+            r"""Client identifier that Ops Manager uses when authenticating to the OAuth 2.0 token endpoint.
+            """
+            
+            client_secret: Optional[str] = Field(default=None, serialization_alias="clientSecret")
+            r"""Client secret that Ops Manager uses with the client ID when authenticating to the OAuth 2.0 token endpoint.
+            """
+            
+            token_url: Optional[str] = Field(default=None, serialization_alias="tokenUrl")
+            r"""Token endpoint that Ops Manager calls to obtain a bearer access token.
             """
             
             role: Optional[str] = Field(default=None, serialization_alias="role")

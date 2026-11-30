@@ -77,7 +77,7 @@ For a complete list of events included in the Ops Manager audit log, see [Audit 
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -173,7 +173,7 @@ For a complete list of events included in the Ops Manager audit log, see [Audit 
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -223,7 +223,7 @@ No description.
         
         
         envelope: Optional[bool] = Field(default=False, serialization_alias="envelope")
-        r"""Specifies whether or not to wrap the response in an [envelope.](/docs/ops-manager/current/core/api/#std-label-api-envelope)
+        r"""Specifies whether or not to wrap the response in an [envelope.](/docs/ops-manager/current/core/api/#std-label-om-api-envelope)
         """
         
         
@@ -235,7 +235,7 @@ No description.
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Displays response in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Displays response in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -285,7 +285,7 @@ No description.
         
         
         envelope: Optional[bool] = Field(default=False, serialization_alias="envelope")
-        r"""Specifies whether or not to wrap the response in an [envelope.](/docs/ops-manager/current/core/api/#std-label-api-envelope)
+        r"""Specifies whether or not to wrap the response in an [envelope.](/docs/ops-manager/current/core/api/#std-label-om-api-envelope)
         """
         
         
@@ -297,7 +297,7 @@ No description.
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Displays response in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Displays response in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     

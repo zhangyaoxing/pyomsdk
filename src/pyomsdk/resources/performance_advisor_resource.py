@@ -53,15 +53,13 @@ To specify multiple namespaces, pass the parameter multiple times using an amper
 For example:
 
 ```
-|  |
-| --- |
-| ?namespaces=data.stocks&namespaces=data.zips&pretty=true |
+?namespaces=data.stocks&namespaces=data.zips&pretty=true
 ```
         """
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
         
@@ -143,15 +141,13 @@ To specify multiple namespaces, pass the parameter multiple times using an amper
 For example:
 
 ```
-|  |
-| --- |
-| ?namespaces=data.stocks&namespaces=data.zips&pretty=true |
+?namespaces=data.stocks&namespaces=data.zips&pretty=true
 ```
         """
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
         
@@ -211,7 +207,7 @@ Retrieves suggested indexes as determined by the [Performance Advisor.](/docs/op
         
         
         envelope: Optional[bool] = Field(default=None, serialization_alias="envelope")
-        r"""Specifies whether or not to wrap the response in an [envelope](/docs/ops-manager/current/core/api/#std-label-api-envelope). The default is `false`.
+        r"""Specifies whether or not to wrap the response in an [envelope](/docs/ops-manager/current/core/api/#std-label-om-api-envelope). The default is `false`.
         """
         
         

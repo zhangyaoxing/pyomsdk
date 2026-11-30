@@ -87,9 +87,7 @@ To specify multiple values for `m`, you must repeat the `m` parameter.
 For example:
 
 ```
-|  |
-| --- |
-| ../measurements?m=CONNECTIONS&m=OPCOUNTER_CMD&m=OPCOUNTER_QUERY |
+../measurements?m=CONNECTIONS&m=OPCOUNTER_CMD&m=OPCOUNTER_QUERY
 ```
 
 You must specify measurements that are valid for the host. Ops Manager returns an error if any specified measurements are invalid For available measurements, see [Measurement Types.](/docs/ops-manager/current/reference/api/measures/measurement-types/#std-label-om-measurement-types)
@@ -109,7 +107,7 @@ For example, to request the last 36 hours, include this query parameter: `period
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
         
@@ -220,9 +218,7 @@ To specify multiple values for `m`, you must repeat the `m` parameter.
 For example:
 
 ```
-|  |
-| --- |
-| ../measurements?m=CONNECTIONS&m=OPCOUNTER_CMD&m=OPCOUNTER_QUERY |
+../measurements?m=CONNECTIONS&m=OPCOUNTER_CMD&m=OPCOUNTER_QUERY
 ```
 
 You must specify measurements that are valid for the host. Ops Manager returns an error if any specified measurements are invalid For available measurements, see [Measurement Types.](/docs/ops-manager/current/reference/api/measures/measurement-types/#std-label-om-measurement-types)
@@ -242,7 +238,7 @@ For example, to request the last 36 hours, include this query parameter: `period
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
         
@@ -349,9 +345,7 @@ To specify multiple values for `m`, you must repeat the `m` parameter.
 For example:
 
 ```
-|  |
-| --- |
-| ../measurements?m=CONNECTIONS&m=OPCOUNTER_CMD&m=OPCOUNTER_QUERY |
+../measurements?m=CONNECTIONS&m=OPCOUNTER_CMD&m=OPCOUNTER_QUERY
 ```
 
 You must specify measurements that are valid for the host. Ops Manager returns an error if any specified measurements are invalid For available measurements, see [Measurement Types.](/docs/ops-manager/current/reference/api/measures/measurement-types/#std-label-om-measurement-types)
@@ -371,7 +365,7 @@ For example, to request the last 36 hours, include this query parameter: `period
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
         
@@ -478,9 +472,7 @@ To specify multiple values for `m`, you must repeat the `m` parameter.
 For example:
 
 ```
-|  |
-| --- |
-| ../measurements?m=CONNECTIONS&m=OPCOUNTER_CMD&m=OPCOUNTER_QUERY |
+../measurements?m=CONNECTIONS&m=OPCOUNTER_CMD&m=OPCOUNTER_QUERY
 ```
 
 You must specify measurements that are valid for the host. Ops Manager returns an error if any specified measurements are invalid For available measurements, see [Measurement Types.](/docs/ops-manager/current/reference/api/measures/measurement-types/#std-label-om-measurement-types)
@@ -500,7 +492,7 @@ For example, to request the last 36 hours, include this query parameter: `period
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
         

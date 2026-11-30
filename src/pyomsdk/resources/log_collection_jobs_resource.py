@@ -43,7 +43,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -105,7 +105,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -170,7 +170,7 @@ For endpoints that return a list of results, the `content` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
         
@@ -210,11 +210,11 @@ When you create a log collection job, Ops Manager starts a background job to dow
     class GetJobPathParams(BaseModel):
         model_config = ConfigDict(populate_by_name=True)
         
-        group_id: str = Field(default="Unique 24-hexadecimal digit string that identifies the log collection request job.", serialization_alias="GROUP-ID")
+        group_id: str = Field(serialization_alias="GROUP-ID")
         r"""Unique 24-hexadecimal digit string that identifies the log collection request job.
         """
         
-        job_id: str = Field(default="Unique 24-hexadecimal digit string that identifies the log collection job to retry. Use the Get All Log Collection Jobs for One Project endpoint to obtain the IDs associated with your project.", serialization_alias="JOB-ID")
+        job_id: str = Field(serialization_alias="JOB-ID")
         r"""Unique 24-hexadecimal digit string that identifies the log collection job to retry. Use the [Get All Log Collection Jobs for One Project](/docs/ops-manager/current/reference/api/log-collections/log-collections-get-all/) endpoint to obtain the IDs associated with your project.
         """
         
@@ -249,7 +249,7 @@ For endpoints that return a list of results, the `results` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
         
@@ -316,7 +316,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -374,7 +374,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -497,7 +497,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     

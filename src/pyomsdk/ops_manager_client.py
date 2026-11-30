@@ -12,6 +12,7 @@ from .resources import S3CompatibleBlockstoreV20Resource
 from .resources import S3CompatibleBlockstoreResource
 from .resources import SyncStoreResource
 from .resources import KeyVaultResource
+from .resources import LicenseKeysResource
 from .resources import GlobalAppSettingsResource
 from .resources import AgentsResource
 from .resources import AlertConfigurationsResource
@@ -37,6 +38,7 @@ from .resources import GlobalEventsResource
 from .resources import GlobalAlertConfigurationsResource
 from .resources import GlobalAlertsResource
 from .resources import ProjectsResource
+from .resources import HostsV20Resource
 from .resources import HostsResource
 from .resources import ImportDeploymentsResource
 from .resources import OrganizationsResource
@@ -46,6 +48,7 @@ from .resources import MaintenanceWindowsResource
 from .resources import MeasurementsResource
 from .resources import ServerLogCollectionJobsResource
 from .resources import PerformanceAdvisorResource
+from .resources import ProcessLifecycleResource
 from .resources import ReElectionJobsResource
 from .resources import RestoreJobsResource
 from .resources import RootResource
@@ -120,6 +123,10 @@ class OpsManagerClient:
     def key_vault_resource(self) -> KeyVaultResource:
         r"""Get the resource object for KeyVaultResource resource."""
         return KeyVaultResource(self._client)
+    @property
+    def license_keys_resource(self) -> LicenseKeysResource:
+        r"""Get the resource object for LicenseKeysResource resource."""
+        return LicenseKeysResource(self._client)
     @property
     def global_app_settings_resource(self) -> GlobalAppSettingsResource:
         r"""Get the resource object for GlobalAppSettingsResource resource."""
@@ -221,6 +228,10 @@ class OpsManagerClient:
         r"""Get the resource object for ProjectsResource resource."""
         return ProjectsResource(self._client)
     @property
+    def hosts_v20_resource(self) -> HostsV20Resource:
+        r"""Get the resource object for HostsV20Resource resource."""
+        return HostsV20Resource(self._client)
+    @property
     def hosts_resource(self) -> HostsResource:
         r"""Get the resource object for HostsResource resource."""
         return HostsResource(self._client)
@@ -256,6 +267,10 @@ class OpsManagerClient:
     def performance_advisor_resource(self) -> PerformanceAdvisorResource:
         r"""Get the resource object for PerformanceAdvisorResource resource."""
         return PerformanceAdvisorResource(self._client)
+    @property
+    def process_lifecycle_resource(self) -> ProcessLifecycleResource:
+        r"""Get the resource object for ProcessLifecycleResource resource."""
+        return ProcessLifecycleResource(self._client)
     @property
     def re_election_jobs_resource(self) -> ReElectionJobsResource:
         r"""Get the resource object for ReElectionJobsResource resource."""

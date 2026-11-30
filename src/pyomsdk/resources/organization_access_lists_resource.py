@@ -21,7 +21,7 @@ class OrganizationAccessListsResource(BaseResource):
         """
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""Unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) to which the target API Key belongs. Use the [/orgs](/docs/ops-manager/current/reference/api/organizations/organization-get-all/) endpoint to retrieve all organizations to which the authenticated user has access.
+        r"""Unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) to which the target API Key belongs. Use the [/orgs](/docs/ops-manager/current/reference/api/organizations/organization-get-all/) endpoint to retrieve all organizations to which the authenticated user has access.
         """
         
     
@@ -55,7 +55,7 @@ For endpoints that return a list of results, the `results` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -115,7 +115,7 @@ No description.
         """
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""Unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) to which the target API key belongs. Request the [/orgs](/docs/ops-manager/current/reference/api/organizations/organization-get-all/) endpoint to retrieve all organizations to which the authenticated user has access.
+        r"""Unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) to which the target API key belongs. Request the [/orgs](/docs/ops-manager/current/reference/api/organizations/organization-get-all/) endpoint to retrieve all organizations to which the authenticated user has access.
         """
         
     
@@ -149,7 +149,7 @@ For endpoints that return a list of results, the `results` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -189,7 +189,7 @@ No description.
         """
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""Unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) to which the target API Key belongs. Request the [/orgs](/docs/ops-manager/current/reference/api/organizations/organization-get-all/) endpoint to retrieve all organizations to which the authenticated user has access.
+        r"""Unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) to which the target API Key belongs. Request the [/orgs](/docs/ops-manager/current/reference/api/organizations/organization-get-all/) endpoint to retrieve all organizations to which the authenticated user has access.
         """
         
     
@@ -223,7 +223,7 @@ For endpoints that return a list of results, the `results` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -267,7 +267,7 @@ No description.
         """
         
         org_id: str = Field(serialization_alias="ORG-ID")
-        r"""Unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-organizations) to which the target API Key belongs. Request the [/orgs](/docs/ops-manager/current/reference/api/organizations/organization-get-all/) endpoint to retrieve all organizations to which the authenticated user has access.
+        r"""Unique identifier for the [organization](/docs/ops-manager/current/organizations-projects/#std-label-om-organizations) to which the target API Key belongs. Request the [/orgs](/docs/ops-manager/current/reference/api/organizations/organization-get-all/) endpoint to retrieve all organizations to which the authenticated user has access.
         """
         
     
@@ -301,7 +301,7 @@ For endpoints that return a list of results, the `results` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     

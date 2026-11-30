@@ -39,7 +39,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -166,7 +166,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -236,7 +236,7 @@ For endpoints that return a list of results, the `content` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -268,7 +268,7 @@ Get all MongoDB hosts in a project. Use the **clusterId** query parameter to onl
         )
     
     
-    class GetByHostnamePortPathParams(BaseModel):
+    class GetByHostnameAndPortPathParams(BaseModel):
         model_config = ConfigDict(populate_by_name=True)
         
         hostname: str = Field(serialization_alias="HOSTNAME")
@@ -285,7 +285,7 @@ Get all MongoDB hosts in a project. Use the **clusterId** query parameter to onl
         
     
     
-    class GetByHostnamePortQueryParams(BaseModel):
+    class GetByHostnameAndPortQueryParams(BaseModel):
         model_config = ConfigDict(populate_by_name=True)
         
         
@@ -302,24 +302,24 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
     
-    def get_by_hostname_port(self,
+    def get_by_hostname_and_port(self,
         
-        path_params: GetByHostnamePortPathParams,
+        path_params: GetByHostnameAndPortPathParams,
         
         
-        query_params: Optional[GetByHostnamePortQueryParams],
+        query_params: Optional[GetByHostnameAndPortQueryParams],
         
         
     ) -> dict[str, Any]:
         r"""
 ## Get One Host by Hostname and Port
 ### Document:
-[Get by Hostname & Port](https://www.mongodb.com/docs/ops-manager/current/reference/api/hosts/get-one-host-by-hostname-port/)
+[Get by Hostname and Port](https://www.mongodb.com/docs/ops-manager/current/reference/api/hosts/get-one-host-by-hostname-port/)
 ### Endpoint:
 `GET /groups/{PROJECT-ID}/hosts/byName/{HOSTNAME}:{PORT}`
 ### Description
@@ -364,7 +364,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -426,7 +426,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     

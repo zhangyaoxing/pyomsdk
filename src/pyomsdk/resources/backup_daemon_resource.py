@@ -39,7 +39,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -89,7 +89,7 @@ Setting these tags limits which backup jobs this Backup Daemon can process. If o
             model_config = ConfigDict(populate_by_name=True)
             
             head_root_directory: Optional[str] = Field(default=None, serialization_alias="headRootDirectory")
-            r"""Root-relative path of the [head directory](/docs/ops-manager/current/reference/glossary/#std-term-head-directory) on this [Backup Daemon](https://www.mongodb.com/docs/ops-manager/current/reference/glossary/#std-term-backup-daemon) host. This directory must end with a slash (`/`). If you omit the slash, the Backup Daemon generates a Java Exception error.
+            r"""Root-relative path of the [head directory](/docs/ops-manager/current/reference/glossary/#std-term-head-directory) on this [Backup Daemon](https://www.mongodb.com/docs/ops-manager/current/reference/glossary/#std-term-backup-daemon) host. Accepts paths with or without a trailing slash. Ops Manager normalizes the path to the canonical form, with exactly one trailing slash, and always stores and returns that form. Multiple trailing slashes collapse to one. For example, if you submit `/data` or `/data//`, Ops Manager stores and returns `/data/`. Lookups accept any spelling and match the canonical form.
             """
             
             machine: str = Field(serialization_alias="machine")
@@ -103,7 +103,7 @@ Setting these tags limits which backup jobs this Backup Daemon can process. If o
         
         
         num_workers: Optional[int] = Field(default=None, serialization_alias="numWorkers")
-        r"""Number of worker processes that can perform tasks (i.e. backup, restore, or groom) for the [Backup Daemon.](https://www.mongodb.com/docs/ops-manager/current/reference/glossary/#std-term-backup-daemon)
+        r"""Number of worker processes that can perform tasks (that is, backup, restore, or groom) for the [Backup Daemon.](https://www.mongodb.com/docs/ops-manager/current/reference/glossary/#std-term-backup-daemon)
         """
         
         
@@ -113,7 +113,7 @@ Setting these tags limits which backup jobs this Backup Daemon can process. If o
         
         
         restore_queryable_jobs_enabled: Optional[bool] = Field(default=None, serialization_alias="restoreQueryableJobsEnabled")
-        r"""Flag indicating whether this [Backup Daemon](https://www.mongodb.com/docs/ops-manager/current/reference/glossary/#std-term-backup-daemon) can perform [queryable restores.](/docs/ops-manager/current/tutorial/query-backup/)
+        r"""Flag indicating whether this [Backup Daemon](https://www.mongodb.com/docs/ops-manager/current/reference/glossary/#std-term-backup-daemon) can perform [queryable restores.](/docs/ops-manager/current/tutorial/query-backup/#std-label-om-query-backup)
         """
         
     
@@ -176,7 +176,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -238,7 +238,7 @@ For endpoints that return a list of results, the `results` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -298,7 +298,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -339,10 +339,7 @@ Retrieves the configuration of one backup daemon.
 Requests encode slashes in the URL path. For example, for Linux platforms, you should add the head directory in this format:
 
 ```
-|  |
-| --- |
-| http://localhost:8080/api/public/v1.0/admin/backup/ |
-| daemon/config/localhost/%2Fdata%2Fbackup%2F |
+http://localhost:8080/api/public/v1.0/admin/backup/daemon/config/localhost/%2Fdata%2Fbackup%2F
 ```
         """
         
@@ -369,7 +366,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -419,7 +416,7 @@ Setting these tags limits which backup jobs this Backup Daemon can process. If o
             model_config = ConfigDict(populate_by_name=True)
             
             head_root_directory: Optional[str] = Field(default=None, serialization_alias="headRootDirectory")
-            r"""Root-relative path of the [head directory](/docs/ops-manager/current/reference/glossary/#std-term-head-directory) on this [Backup Daemon](https://www.mongodb.com/docs/ops-manager/current/reference/glossary/#std-term-backup-daemon) host. This directory must end with a slash (`/`). If you omit the slash, the Backup Daemon generates a Java Exception error.
+            r"""Root-relative path of the [head directory](/docs/ops-manager/current/reference/glossary/#std-term-head-directory) on this [Backup Daemon](https://www.mongodb.com/docs/ops-manager/current/reference/glossary/#std-term-backup-daemon) host. Accepts paths with or without a trailing slash. Ops Manager normalizes the path to the canonical form, with exactly one trailing slash, and always stores and returns that form. Multiple trailing slashes collapse to one. For example, if you submit `/data` or `/data//`, Ops Manager stores and returns `/data/`. Lookups accept any spelling and match the canonical form.
             """
             
             machine: str = Field(serialization_alias="machine")
@@ -433,7 +430,7 @@ Setting these tags limits which backup jobs this Backup Daemon can process. If o
         
         
         num_workers: Optional[int] = Field(default=None, serialization_alias="numWorkers")
-        r"""Number of worker processes that can perform tasks (i.e. backup, restore, or groom) for the [Backup Daemon.](https://www.mongodb.com/docs/ops-manager/current/reference/glossary/#std-term-backup-daemon)
+        r"""Number of worker processes that can perform tasks (that is, backup, restore, or groom) for the [Backup Daemon.](https://www.mongodb.com/docs/ops-manager/current/reference/glossary/#std-term-backup-daemon)
         """
         
         
@@ -443,7 +440,7 @@ Setting these tags limits which backup jobs this Backup Daemon can process. If o
         
         
         restore_queryable_jobs_enabled: Optional[bool] = Field(default=None, serialization_alias="restoreQueryableJobsEnabled")
-        r"""Flag indicating whether this [Backup Daemon](https://www.mongodb.com/docs/ops-manager/current/reference/glossary/#std-term-backup-daemon) can perform [queryable restores.](/docs/ops-manager/current/tutorial/query-backup/)
+        r"""Flag indicating whether this [Backup Daemon](https://www.mongodb.com/docs/ops-manager/current/reference/glossary/#std-term-backup-daemon) can perform [queryable restores.](/docs/ops-manager/current/tutorial/query-backup/#std-label-om-query-backup)
         """
         
     

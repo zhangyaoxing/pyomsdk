@@ -31,7 +31,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -117,6 +117,21 @@ To learn more about Load Factor, see [Edit One Existing Blockstore.](/docs/ops-m
         """
         
         
+        object_retention_days: Optional[int] = Field(default=None, serialization_alias="objectRetentionDays")
+        r"""Number of days that Ops Manager protects this S3-compatible storage blockstore's objects with Object Lock. Set this value to match the default retention period configured on the S3-compatible storage bucket. When you save a store with `assignmentEnabled` set to `true`, Ops Manager validates the bucket's Object Lock behavior using temporary test objects. However, Ops Manager does not read the bucket's Object Lock configuration, so it cannot detect a mismatch between this value and the bucket's retention settings.
+        """
+        
+        
+        object_retention_mode: Optional[str] = Field(default=None, serialization_alias="objectRetentionMode")
+        r"""Object Lock retention mode that Ops Manager applies to this S3-compatible storage blockstore's objects. Set this value to match the retention mode configured on the S3-compatible storage bucket. When you save a store with `assignmentEnabled` set to `true`, Ops Manager validates the bucket's Object Lock behavior using temporary test objects. However, Ops Manager does not read the bucket's Object Lock configuration, so it cannot detect a mismatch between this value and the bucket's retention settings.
+
+Ops Manager accepts the following values for this option:
+
+- `GOVERNANCE`
+- `COMPLIANCE`
+        """
+        
+        
         oidc: Optional[dict] = Field(default=None, serialization_alias="oidc")
         r"""*Optional.* OIDC authentication settings for this store. The `oidc` object accepts the following fields:
 
@@ -149,7 +164,7 @@ To review the S3-compatible storage bucket URL conventions, see the [AWS S3 docu
         s3_auth_method: Optional[S3AuthMethod] = Field(default=None, serialization_alias="s3AuthMethod")
         r"""Method used to authorize access to the S3-compatible storage bucket specified in **s3BucketName**.
 
-Accepted values for this option are:
+Ops Manager accepts the following values for this option:
 
 - `KEYS` or None: Ops Manager uses **awsAccessKey** and **awsSecretKey** to authorize access to S3-compatible storage bucket specified in **s3BucketName**.
 - `IAM_ROLE`: Ops Manager uses an AWS IAM role to authorize access to S3-compatible storage bucket specified in **s3BucketName**. **awsAccessKey** and **awsSecretKey** fields are ignored. To learn more, see the [AWS documentation](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-roles-for-amazon-ec2.html#attach-iam-role)
@@ -260,7 +275,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -322,7 +337,7 @@ For endpoints that return a list of results, the `content` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -378,7 +393,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -436,7 +451,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -514,6 +529,21 @@ To learn more about Load Factor, see [Edit One Existing Blockstore.](/docs/ops-m
         
         object_lock_enabled: Optional[bool] = Field(default=None, serialization_alias="objectLockEnabled")
         r"""Flag that indicates whether object lock is enabled to prevent the objects in an S3 bucket from being deleted.
+        """
+        
+        
+        object_retention_days: Optional[int] = Field(default=None, serialization_alias="objectRetentionDays")
+        r"""Number of days that Ops Manager protects this S3-compatible storage blockstore's objects with Object Lock. Set this value to match the default retention period configured on the S3-compatible storage bucket. When you save a store with `assignmentEnabled` set to `true`, Ops Manager validates the bucket's Object Lock behavior using temporary test objects. However, Ops Manager does not read the bucket's Object Lock configuration, so it cannot detect a mismatch between this value and the bucket's retention settings.
+        """
+        
+        
+        object_retention_mode: Optional[str] = Field(default=None, serialization_alias="objectRetentionMode")
+        r"""Object Lock retention mode that Ops Manager applies to this S3-compatible storage blockstore's objects. Set this value to match the retention mode configured on the S3-compatible storage bucket. When you save a store with `assignmentEnabled` set to `true`, Ops Manager validates the bucket's Object Lock behavior using temporary test objects. However, Ops Manager does not read the bucket's Object Lock configuration, so it cannot detect a mismatch between this value and the bucket's retention settings.
+
+Ops Manager accepts the following values for this option:
+
+- `GOVERNANCE`
+- `COMPLIANCE`
         """
         
         

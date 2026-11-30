@@ -9,6 +9,7 @@ from .s3_compatible_blockstore_v20_resource import S3CompatibleBlockstoreV20Reso
 from .s3_compatible_blockstore_resource import S3CompatibleBlockstoreResource
 from .sync_store_resource import SyncStoreResource
 from .key_vault_resource import KeyVaultResource
+from .license_keys_resource import LicenseKeysResource
 from .global_app_settings_resource import GlobalAppSettingsResource
 from .agents_resource import AgentsResource
 from .alert_configurations_resource import AlertConfigurationsResource
@@ -34,6 +35,7 @@ from .global_events_resource import GlobalEventsResource
 from .global_alert_configurations_resource import GlobalAlertConfigurationsResource
 from .global_alerts_resource import GlobalAlertsResource
 from .projects_resource import ProjectsResource
+from .hosts_v20_resource import HostsV20Resource
 from .hosts_resource import HostsResource
 from .import_deployments_resource import ImportDeploymentsResource
 from .organizations_resource import OrganizationsResource
@@ -43,6 +45,7 @@ from .maintenance_windows_resource import MaintenanceWindowsResource
 from .measurements_resource import MeasurementsResource
 from .server_log_collection_jobs_resource import ServerLogCollectionJobsResource
 from .performance_advisor_resource import PerformanceAdvisorResource
+from .process_lifecycle_resource import ProcessLifecycleResource
 from .re_election_jobs_resource import ReElectionJobsResource
 from .restore_jobs_resource import RestoreJobsResource
 from .root_resource import RootResource
@@ -74,6 +77,7 @@ __all__ = [
     "S3CompatibleBlockstoreResource",
     "SyncStoreResource",
     "KeyVaultResource",
+    "LicenseKeysResource",
     "GlobalAppSettingsResource",
     "AgentsResource",
     "AlertConfigurationsResource",
@@ -99,6 +103,7 @@ __all__ = [
     "GlobalAlertConfigurationsResource",
     "GlobalAlertsResource",
     "ProjectsResource",
+    "HostsV20Resource",
     "HostsResource",
     "ImportDeploymentsResource",
     "OrganizationsResource",
@@ -108,6 +113,7 @@ __all__ = [
     "MeasurementsResource",
     "ServerLogCollectionJobsResource",
     "PerformanceAdvisorResource",
+    "ProcessLifecycleResource",
     "ReElectionJobsResource",
     "RestoreJobsResource",
     "RootResource",

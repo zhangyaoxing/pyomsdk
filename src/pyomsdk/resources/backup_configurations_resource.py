@@ -46,7 +46,7 @@ For endpoints that return a list of results, the `content` object is an envelope
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag that indicates whether the response body should be in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -108,7 +108,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -170,7 +170,7 @@ For endpoints that return one result, the response body includes:
         
         
         pretty: Optional[bool] = Field(default=False, serialization_alias="pretty")
-        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Prettyprint?oldid=791126873) format.
+        r"""Flag indicating whether the response body is in a [prettyprint](https://en.wikipedia.org/wiki/Pretty-printing) format.
         """
         
     
@@ -192,6 +192,8 @@ For endpoints that return one result, the response body includes:
         
         disable_certificate_revocation_check: Optional[bool] = Field(default=None, serialization_alias="disableCertificateRevocationCheck")
         r"""When connecting to the MongoDB deployment you are backing up, indicates whether the backup agent should use the [tlsDisableCertificateRevocationCheck connection string option.](https://specifications.readthedocs.io/en/latest/ocsp-support/ocsp-support/#tlsdisablecertificaterevocationcheck)
+
+Do not set this parameter to `true` when the backup configuration uses TLS and the backup agents skip certificate verification ([`sslRequireValidServerCertificates`](/docs/ops-manager/current/reference/mongodb-agent-settings/#mongodb-bsetting-bsetting.sslRequireValidServerCertificates) is `false`). The MongoDB Go driver refuses TLS configurations that combine `tlsDisableCertificateRevocationCheck` with disabled certificate verification, so Ops Manager rejects this combination with a 409 Conflict error rather than allow a configuration that would break the backup agent's connection. Enable certificate verification before disabling revocation checks.
         """
         
         
@@ -265,7 +267,7 @@ This parameter must meet the following conditions:
             model_config = ConfigDict(populate_by_name=True)
             
             snapshot_store_id: Optional[str] = Field(default=None, serialization_alias="snapshotStoreId")
-            r"""String that identifies the S3 blockstore to transition to. New snapshots will be stored in this destination S3 blockstore. Existing snapshots remain in the original store until they expire based on your configured retention policy. If you provide the `snapshotStore` object, you must specify both the `snapshotStoreType` and `snapshotStoreId` parameters.
+            r"""String that identifies the S3 blockstore to transition to. New snapshots are stored in this destination S3 blockstore. Existing snapshots remain in the original store until they expire based on your configured retention policy. If you provide the `snapshotStore` object, you must specify both the `snapshotStoreType` and `snapshotStoreId` parameters.
             """
             
             snapshot_store_type: Optional[str] = Field(default=None, serialization_alias="snapshotStoreType")
