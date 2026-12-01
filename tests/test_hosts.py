@@ -1,7 +1,6 @@
 from pyomsdk.ops_manager_client import OpsManagerClient
 from pyomsdk.resources.hosts_resource import HostsResource
 
-
 # Pylint does not understand pytest fixture injection and reports false positives.
 # pylint: disable=redefined-outer-name
 
@@ -44,9 +43,9 @@ def test_hosts_get_by_id_and_hostname_port(
     assert hostname is not None
     assert port is not None
 
-    by_name_path = HostsResource.GetByHostnamePortPathParams(
+    by_name_path = HostsResource.GetByHostnameAndPortPathParams(
         project_id=project_with_cluster["id"], hostname=hostname, port=str(port)
     )
-    by_name = resource.get_by_hostname_port(by_name_path, None)
+    by_name = resource.get_by_hostname_and_port(by_name_path, None)
     assert by_name is not None
     assert "error" not in by_name

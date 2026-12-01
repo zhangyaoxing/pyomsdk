@@ -74,7 +74,7 @@ def get_project_with_cluster(client: OpsManagerClient):
 
 
 @pytest.fixture(name="cluster")
-def cluster(client: OpsManagerClient, project_with_cluster: dict[str, Any]) -> dict[str, Any]:
+def get_cluster(client: OpsManagerClient, project_with_cluster: dict[str, Any]) -> dict[str, Any]:
     cluster_resource = client.clusters_resource
     pid: Optional[str] = project_with_cluster.get("id")
     assert pid is not None, "Project ID should not be None"
@@ -86,6 +86,24 @@ def cluster(client: OpsManagerClient, project_with_cluster: dict[str, Any]) -> d
             f"No clusters found in project '{project_with_cluster['name']}', skipping test."
         )
     return clusters["results"][0]
+
+
+@pytest.fixture(name="host")
+def get_host(client: OpsManagerClient, project_with_cluster: dict[str, Any]) -> dict[str, Any]:
+    """Return every host of the project that `project_with_cluster` points to."""
+    resource = client.hosts_resource
+    project_id: Optional[str] = project_with_cluster.get("id")
+    assert project_id is not None, "Project ID should not be None"
+    result = resource.get_by_hostname_and_port(
+        resource.GetByHostnameAndPortPathParams(
+            project_id=project_id, hostname="mongo_1_1", port="27017"
+        ),
+        None,
+    )
+    host: dict[str, Any] = result or {}
+    if not host:
+        pytest.skip(f"No hosts found in project '{project_with_cluster['name']}', skipping test.")
+    return host
 
 
 @pytest.fixture(name="api_key")

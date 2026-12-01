@@ -3,7 +3,6 @@ import pytest
 from pyomsdk.ops_manager_client import OpsManagerClient
 from pyomsdk.resources.backup_daemon_resource import BackupDaemonResource
 
-
 # Pylint does not understand pytest fixture injection and reports false positives.
 # pylint: disable=redefined-outer-name
 
@@ -55,7 +54,8 @@ def test_backup_daemon_delete(client: OpsManagerClient) -> None:
     )
     query_params = None
     result = resource.delete(path_params, query_params)
-    assert result is None
+    assert result is not None
+    assert result["error"] == 404
 
 
 def test_backup_daemon_update(client: OpsManagerClient, backup_daemon) -> None:
