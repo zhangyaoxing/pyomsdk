@@ -68,7 +68,7 @@ For endpoints that return a list of results, the `content` object is an envelope
         r"""
 ## Get All Hosts with Replication Health
 ### Document:
-[Get All](https://www.mongodb.com/docs/ops-manager/current/reference/api/hosts-v2/get-all-hosts-in-group-v2/)
+[Get All](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/hosts-v2/get-all-hosts-in-group-v2/)
 ### Endpoint:
 `GET /groups/{PROJECT-ID}/hosts`
 ### Description
@@ -130,7 +130,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Get One Host by Hostname and Port with Replication Health
 ### Document:
-[Get by Hostname and Port](https://www.mongodb.com/docs/ops-manager/current/reference/api/hosts-v2/get-one-host-by-hostname-port-v2/)
+[Get by Hostname and Port](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/hosts-v2/get-one-host-by-hostname-port-v2/)
 ### Endpoint:
 `GET /groups/{PROJECT-ID}/hosts/byName/{HOSTNAME-PORT}`
 ### Description
@@ -192,7 +192,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Get One Host by ID with Replication Health
 ### Document:
-[Get by ID](https://www.mongodb.com/docs/ops-manager/current/reference/api/hosts-v2/get-one-host-by-id-v2/)
+[Get by ID](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/hosts-v2/get-one-host-by-id-v2/)
 ### Endpoint:
 `GET /groups/{PROJECT-ID}/hosts/{HOST-ID}`
 ### Description

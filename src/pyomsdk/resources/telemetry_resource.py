@@ -23,7 +23,7 @@ class TelemetryResource(BaseResource):
         r"""
 ## Retrieve Telemetry Data
 ### Document:
-[Retrieve Telemetry Data](https://www.mongodb.com/docs/ops-manager/current/reference/api/telemetry/get-data/)
+[Retrieve Telemetry Data](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/telemetry/get-data/)
 ### Endpoint:
 `GET /collection/details`
 ### Description
@@ -45,7 +45,7 @@ Retrieve telemetry collection status and configuration details for your Ops Mana
         
         
         enabled: bool = Field(serialization_alias="enabled")
-        r"""Set to `true` to enable telemetry, or `false` to disable telemetry. Starting in Ops Manager 9.0.2 and 8.0.28, `false` turns off product usage telemetry: Ops Manager stops collecting and sending it, and `next_job` becomes `null`. Setting `false` requires an active telemetry exemption on the installed license key. To learn how to request an exemption, see [Telemetry Exemption](/docs/ops-manager/current/reference/telemetry-overview/#std-label-om-product-usage-telemetry-exemption)
+        r"""Set to `true` to enable telemetry, or `false` to disable telemetry. Starting in Ops Manager 9.0.2 and 8.0.28, `false` turns off product usage telemetry: Ops Manager stops collecting and sending it, and `next_job` becomes `null`. Setting `false` requires an active telemetry exemption on the installed license key. To learn how to request an exemption, see [Telemetry Exemption](/docs/ops-manager/v8.0/reference/telemetry-overview/#std-label-om-product-usage-telemetry-exemption)
         """
         
     
@@ -59,7 +59,7 @@ Retrieve telemetry collection status and configuration details for your Ops Mana
         r"""
 ## Toggle Telemetry Status
 ### Document:
-[Toggle Telemetry Status](https://www.mongodb.com/docs/ops-manager/current/reference/api/telemetry/toggle-status/)
+[Toggle Telemetry Status](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/telemetry/toggle-status/)
 ### Endpoint:
 `PATCH /collection/status`
 ### Description

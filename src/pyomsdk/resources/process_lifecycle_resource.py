@@ -65,7 +65,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Restart a Process with the Public API
 ### Document:
-[Restart a Process](https://www.mongodb.com/docs/ops-manager/current/reference/api/process-lifecycle/process-lifecycle-restart/)
+[Restart a Process](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/process-lifecycle/process-lifecycle-restart/)
 ### Endpoint:
 `POST /groups/{GROUP-ID}/process/{HOST-PORT}:restart`
 ### Description
@@ -132,7 +132,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Resync a Process with the Public API
 ### Document:
-[Resync a Process](https://www.mongodb.com/docs/ops-manager/current/reference/api/process-lifecycle/process-lifecycle-resync/)
+[Resync a Process](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/process-lifecycle/process-lifecycle-resync/)
 ### Endpoint:
 `POST /groups/{GROUP-ID}/process/{HOST-PORT}:resync`
 ### Description
@@ -199,7 +199,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Shut Down a Process with the Public API
 ### Document:
-[Shut Down a Process](https://www.mongodb.com/docs/ops-manager/current/reference/api/process-lifecycle/process-lifecycle-shutdown/)
+[Shut Down a Process](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/process-lifecycle/process-lifecycle-shutdown/)
 ### Endpoint:
 `POST /groups/{GROUP-ID}/process/{HOST-PORT}:shutdown`
 ### Description
@@ -266,7 +266,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Start a Process with the Public API
 ### Document:
-[Start a Process](https://www.mongodb.com/docs/ops-manager/current/reference/api/process-lifecycle/process-lifecycle-startup/)
+[Start a Process](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/process-lifecycle/process-lifecycle-startup/)
 ### Endpoint:
 `POST /groups/{GROUP-ID}/process/{HOST-PORT}:startup`
 ### Description

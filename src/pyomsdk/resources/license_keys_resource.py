@@ -46,7 +46,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Get the Key Manager ID of an Installation
 ### Document:
-[Get Key Manager ID](https://www.mongodb.com/docs/ops-manager/current/reference/api/admin/license-keys/get-key-manager-id/)
+[Get Key Manager ID](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/admin/license-keys/get-key-manager-id/)
 ### Endpoint:
 `GET /admin/artifacts/identity`
 ### Description
@@ -104,7 +104,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Get the Release Receipt for a License Key
 ### Document:
-[Get Release Receipt](https://www.mongodb.com/docs/ops-manager/current/reference/api/admin/license-keys/get-license-key-release-receipt/)
+[Get Release Receipt](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/admin/license-keys/get-license-key-release-receipt/)
 ### Endpoint:
 `GET /admin/artifacts/{artifactId}/receipt`
 ### Description
@@ -152,7 +152,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Get the License Key Status of an Installation
 ### Document:
-[Get Status](https://www.mongodb.com/docs/ops-manager/current/reference/api/admin/license-keys/get-license-key-status/)
+[Get Status](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/admin/license-keys/get-license-key-status/)
 ### Endpoint:
 `GET /admin/licenses`
 ### Description
@@ -200,7 +200,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Install a License Key in Ops Manager
 ### Document:
-[Install](https://www.mongodb.com/docs/ops-manager/current/reference/api/admin/license-keys/install-license-key/)
+[Install](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/admin/license-keys/install-license-key/)
 ### Endpoint:
 `PUT /admin/licenses`
 ### Description
@@ -248,7 +248,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Recompute the License Key Status on Demand
 ### Document:
-[Recompute Status](https://www.mongodb.com/docs/ops-manager/current/reference/api/admin/license-keys/recompute-license-key-status/)
+[Recompute Status](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/admin/license-keys/recompute-license-key-status/)
 ### Endpoint:
 `POST /admin/licenses/recompute`
 ### Description
@@ -267,7 +267,7 @@ Ops Manager calculates the license key status every hour and after you install o
         model_config = ConfigDict(populate_by_name=True)
         
         artifact_id: str = Field(serialization_alias="artifactId")
-        r"""Unique identifier of the license key to release. Retrieve this value from the `licenses[n].artifactId` field of the [Get the License Key Status of an Installation](/docs/ops-manager/current/reference/api/admin/license-keys/get-license-key-status/#std-label-om-api-get-license-key-status) response.
+        r"""Unique identifier of the license key to release. Retrieve this value from the `licenses[n].artifactId` field of the [Get the License Key Status of an Installation](/docs/ops-manager/v8.0/reference/api/admin/license-keys/get-license-key-status/#std-label-om-api-get-license-key-status) response.
         """
         
     
@@ -306,7 +306,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Release a License Key from Ops Manager
 ### Document:
-[Release](https://www.mongodb.com/docs/ops-manager/current/reference/api/admin/license-keys/release-license-key/)
+[Release](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/admin/license-keys/release-license-key/)
 ### Endpoint:
 `DELETE /admin/licenses/{artifactId}`
 ### Description
@@ -354,7 +354,7 @@ For endpoints that return one result, the response body includes:
         r"""
 ## Rotate the Identity Key of an Installation
 ### Document:
-[Rotate Identity Key](https://www.mongodb.com/docs/ops-manager/current/reference/api/admin/license-keys/rotate-identity-key/)
+[Rotate Identity Key](https://www.mongodb.com/docs/ops-manager/v8.0/reference/api/admin/license-keys/rotate-identity-key/)
 ### Endpoint:
 `POST /admin/artifacts/identity/rotate`
 ### Description
